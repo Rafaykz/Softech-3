@@ -1,29 +1,32 @@
-COMMUNICATION TECH Bootstrap Website
-==========================
+COMMUNICATION TECH - Clean Bootstrap Website
+======================================
 
-Pages
------
+Included pages:
 - /
-- internet.html
-- tv.html
-- bundles.html
-- about.html
-- contact.html
-- privacy.html
-- terms.html
+- about-us.html
+- trademark-registration.html
+- copyright-registration.html
+- comprehensive-search.html
+- trademark-monitoring.html
+- llc-formation.html
+- contact-us.html
+- privacy-policy.html
+- terms-of-service.html
 
-Assets
-------
-- assets/css/style.css
-- assets/js/main.js
+Assets:
+- assets/style.css
+- assets/main.js
 
-Libraries
----------
+Technology:
+- HTML5
 - Bootstrap 5.3.3
-- Font Awesome 6.7.2
-- Google Font: Inter
+- Font Awesome 6.6.0
+- Google Fonts / Poppins
+- Custom CSS animations
+- Vanilla JavaScript scroll effects
 
-Notes
------
-Open / in a browser to preview the website.
-All pages use the same shared CSS and JavaScript files.
+Notes:
+- HTML, CSS and JavaScript are fully formatted for easy editing.
+- Public images from the reference website are loaded by URL.
+- Contact forms are frontend demo forms and require a backend before production use.
+- Review legal-policy text before publishing on a production website.
